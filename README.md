@@ -1,6 +1,7 @@
-### Hi, this is Asadodaya
+### Asadodaya
+**Honest tools for your hardware.**
 
-A small studio making honest, privacy-first tools for everyday PC users.
+A small studio making privacy-first tools for everyday PC users.
 
 **What I'm building**
 - **[Diff](https://github.com/Asadodaya/diff)**: see what every Windows, driver and app update changed on your PC, in plain words, with a score for each. Free and open source; nothing leaves your PC. *Beta.*
